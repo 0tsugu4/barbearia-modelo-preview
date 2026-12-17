@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="t">
+  <title id="t">Cobre Barbearia</title>
+  <defs>
+    <linearGradient id="cu" x1="0" y1="0" x2="1" y2="1" color-interpolation="linearRGB">
+      <stop offset="0%" stop-color="#E3A774"/>
+      <stop offset="35%" stop-color="#C47F45"/>
+      <stop offset="65%" stop-color="#B87333"/>
+      <stop offset="100%" stop-color="#7A4520"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="#0E0C0B"/>
+  <g fill="none" stroke="url(#cu)">
+    <circle cx="200" cy="170" r="118" stroke-width="3"/>
+    <circle cx="200" cy="170" r="106" stroke-width="1"/>
+    <!-- C aberto -->
+    <path d="M262 112 A82 82 0 1 0 262 228" stroke-width="14" stroke-linecap="butt"/>
+  </g>
+  <!-- navalha: lâmina atravessando a abertura do C -->
+  <g fill="url(#cu)" transform="rotate(-9 200 172)">
+    <path d="M192 160 L300 160 Q314 160 316 172 L318 184 Q306 192 284 192 L210 190 Q196 189 192 180 Z"/>
+    <rect x="112" y="166" width="80" height="10" rx="5"/>
+    <circle cx="192" cy="171" r="6" fill="#0E0C0B" stroke="url(#cu)" stroke-width="2.5"/>
+  </g>
+  <g fill="url(#cu)" text-anchor="middle" font-family="'Bebas Neue','Oswald','Arial Narrow',sans-serif">
+    <text x="200" y="338" font-size="54" letter-spacing="14">COBRE</text>
+    <text x="200" y="368" font-size="15" letter-spacing="7">BARBEARIA · GOIÂNIA</text>
+  </g>
+</svg>

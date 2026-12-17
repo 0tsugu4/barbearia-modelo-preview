@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cobre Barbearia | Corte e barba com hora marcada no Setor Bueno, Goiânia</title>
+<meta name="description" content="Barbearia no Setor Bueno, Goiânia. Corte, barba com toalha quente e acabamento na navalha, com hora marcada pelo WhatsApp. Ter a sáb.">
+<meta name="theme-color" content="#0E0C0B">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cobre Barbearia | Setor Bueno, Goiânia">
+<meta property="og:description" content="Corte e barba com hora marcada. Escolha o corte, o barbeiro e o horário pelo WhatsApp.">
+<meta property="og:image" content="https://0tsugu4.github.io/barbearia-modelo-preview/imagens/quadros/t1/d/001.webp">
+<meta property="og:locale" content="pt_BR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="imagens/quadros/t1/d/001.webp" media="(min-width: 700px)">
+<link rel="preload" as="image" href="imagens/quadros/t1/m/001.webp" media="(max-width: 699px)">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BarberShop",
+  "name": "Cobre Barbearia",
+  "image": "imagens/quadros/t1/d/001.webp",
+  "telephone": "+55 62 90000-0000",
+  "priceRange": "R$ 15 a R$ 90",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Exemplo, 123",
+    "addressLocality": "Goiânia",
+    "addressRegion": "GO",
+    "addressCountry": "BR"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "20:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "18:00"}
+  ]
+}
+</script>
+<style>
+:root{
+  --preto:#0E0C0B; --carvao:#1A1614; --carvao-2:#241E1B;
+  --cobre:#B87333; --cobre-claro:#D9955A; --cobre-escuro:#7A4520;
+  --creme:#EFE6DC; --creme-2:#C9BDB1;
+  --titulo:"Bebas Neue","Oswald","Arial Narrow",sans-serif;
+  --texto:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--preto);color:var(--creme);font:400 16px/1.6 var(--texto);overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--cobre-claro);outline-offset:3px;border-radius:4px}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.pular{position:fixed;left:12px;top:-60px;z-index:100;background:var(--creme);color:var(--preto);padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none}
+.pular:focus{top:12px}
+
+/* ---------- palco: o fundo que anda com a rolagem ---------- */
+.palco{position:fixed;inset:0;z-index:0;background:var(--preto)}
+.palco canvas{width:100%;height:100%;display:block}
+.palco::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    linear-gradient(90deg,rgba(14,12,11,.88) 0%,rgba(14,12,11,.35) 30%,rgba(14,12,11,0) 42%,rgba(14,12,11,0) 58%,rgba(14,12,11,.35) 70%,rgba(14,12,11,.88) 100%),
+    linear-gradient(180deg,rgba(14,12,11,.55) 0%,rgba(14,12,11,0) 18%,rgba(14,12,11,0) 80%,rgba(14,12,11,.6) 100%)}
+.no-js .palco{background:url(imagens/quadros/t1/d/001.webp) center/cover}
+.no-js .palco canvas{display:none}
+.carregando{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:2;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--creme-2);transition:opacity .4s}
+.carregando.ok,.no-js .carregando{opacity:0;pointer-events:none}
+
+/* ---------- topo ---------- */
+.topo{position:fixed;inset:0 0 auto;z-index:30;display:flex;align-items:center;gap:24px;padding:12px clamp(16px,4vw,48px);transition:background .3s,backdrop-filter .3s}
+.topo.solido{background:rgba(14,12,11,.86);backdrop-filter:blur(10px)}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}
+.marca img{width:40px;height:40px;border-radius:50%}
+.marca span{font:400 26px/1 var(--titulo);letter-spacing:.14em;color:var(--creme)}
+.menu{margin-left:auto;display:flex;gap:4px;align-items:center}
+.menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;text-decoration:none;font-size:14px;font-weight:600;color:var(--creme-2);transition:color .2s}
+.menu a:hover{color:var(--creme)}
+.menu a.cta{color:var(--preto);background:var(--cobre-claro);border-radius:999px;padding:0 20px;margin-left:8px}
+.menu a.cta:hover{background:var(--creme)}
+.abrir-menu{display:none;margin-left:auto;min-width:44px;min-height:44px;border:1px solid rgba(239,230,220,.3);background:transparent;color:var(--creme);border-radius:999px;font:600 14px var(--texto);padding:0 16px;cursor:pointer}
+.progresso{position:fixed;left:0;top:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--cobre-claro);z-index:31}
+
+/* ---------- capítulos ---------- */
+main{position:relative;z-index:1}
+.cap{position:relative;height:var(--h,250vh)}
+.passo{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:96px clamp(16px,4vw,56px) 48px}
+.passo.dir{justify-content:flex-end}
+.painel{max-width:400px;padding:28px 28px 30px;background:rgba(14,12,11,.6);border-top:1px solid var(--cobre);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.cena{display:flex;gap:10px;align-items:center;margin:0 0 18px;font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--cobre-claro)}
+.cena::before{content:"";width:28px;height:1px;background:currentColor}
+h1,h2,h3{font-family:var(--titulo);font-weight:400;letter-spacing:.02em;line-height:1.02;margin:0;padding-top:.08em}
+h1{font-size:clamp(46px,5.4vw,82px)}
+.painel.hero{max-width:540px}
+h2{font-size:clamp(42px,5.2vw,72px)}
+h3{font-size:28px;letter-spacing:.04em}
+.painel p{margin:16px 0 0;color:var(--creme-2)}
+.painel strong{color:var(--creme);font-weight:600}
+.botoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:700 15px var(--texto);text-decoration:none;cursor:pointer;border:1px solid transparent;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-cobre{background:var(--cobre-claro);color:var(--preto)}
+.btn-cobre:hover{background:var(--creme)}
+.btn-linha{border-color:rgba(239,230,220,.35);color:var(--creme);background:transparent}
+.btn-linha:hover{border-color:var(--cobre-claro);color:var(--cobre-claro)}
+.dica-rolar{display:flex;align-items:center;gap:10px;margin-top:28px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--creme-2)}
+.dica-rolar i{width:1px;height:36px;background:linear-gradient(var(--cobre-claro),transparent);animation:desce 1.8s var(--ease) infinite}
+@keyframes desce{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.ficha{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:2px}
+.ficha li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid rgba(239,230,220,.12);font-size:14px;color:var(--creme-2)}
+.ficha li b{color:var(--creme);font-weight:600;text-align:right}
+
+/* lista numerada (passos da casa, ritual da barba) */
+.ordem{list-style:none;counter-reset:n;margin:22px 0 0;padding:0;display:grid;gap:18px}
+.ordem li{counter-increment:n;display:grid;grid-template-columns:44px 1fr;gap:4px 12px;color:var(--creme-2);font-size:15px}
+.ordem li::before{content:counter(n,decimal-leading-zero);grid-row:span 2;font:400 30px/1 var(--titulo);color:var(--cobre-claro)}
+.ordem li b{color:var(--creme);font-weight:600}
+.selo{margin-top:22px;padding:14px 16px;border:1px dashed rgba(217,149,90,.5);font-size:14px;color:var(--creme-2)}
+.selo b{color:var(--cobre-claro)}
+
+/* entrada pelos lados */
+.js .entra{opacity:0;transform:translateX(var(--de,-48px));transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .dir .entra{--de:48px}
+.js .entra.visivel{opacity:1;transform:none}
+
+/* ---------- cortes: espelho que troca ---------- */
+.fixo{position:sticky;top:0;height:100vh;height:100svh;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:96px clamp(16px,4vw,56px) 40px}
+.cortes-lista{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:8px}
+.corte-btn{width:100%;display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 12px;min-height:64px;padding:12px 16px;text-align:left;background:rgba(239,230,220,.04);border:1px solid rgba(239,230,220,.16);border-radius:10px;color:var(--creme);font:inherit;cursor:pointer;transition:border-color .2s,background .2s}
+.corte-btn:hover{border-color:rgba(217,149,90,.6)}
+.corte-btn[aria-pressed="true"]{border-color:var(--cobre-claro);background:rgba(184,115,51,.16)}
+.corte-btn .nome{font:400 24px/1 var(--titulo);letter-spacing:.05em}
+.corte-btn .preco{font-weight:700;color:var(--cobre-claro)}
+.corte-btn .tempo{grid-column:1/-1;font-size:13px;color:var(--creme-2)}
+.corte-info{max-width:330px}
+.painel p.mais-cortes{margin-top:14px;font-size:14px;color:var(--cobre-claro)}
+.corte-info p{min-height:5.2em}
+
+/* ---------- serviços: cardápio ---------- */
+.cardapio{list-style:none;margin:22px 0 0;padding:0}
+.cardapio li{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:10px;padding:9px 0}
+.cardapio .s{font-weight:600;color:var(--creme)}
+.cardapio .pontos{border-bottom:1px dotted rgba(239,230,220,.35);transform:translateY(-4px)}
+.cardapio .v{font:400 24px/1 var(--titulo);letter-spacing:.04em;color:var(--cobre-claro)}
+.cardapio small{grid-column:1/-1;margin-top:-6px;font-size:13px;color:var(--creme-2)}
+
+/* ---------- balcão: cartão e agenda ---------- */
+.balcao{position:relative;min-height:100vh;min-height:100svh;display:grid;grid-template-columns:minmax(0,360px) minmax(0,460px);justify-content:center;align-items:center;gap:clamp(24px,4vw,56px);padding:110px clamp(16px,4vw,56px) 64px}
+.balcao::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(14,12,11,.35),rgba(14,12,11,.7));z-index:-1}
+.cartao-wrap{perspective:900px}
+.cartao{aspect-ratio:1.75;padding:22px 24px;border-radius:10px;background:linear-gradient(145deg,#1d1815,#0f0c0b 60%);border:1px solid var(--cobre);box-shadow:0 30px 60px rgba(0,0,0,.55),inset 0 0 0 4px rgba(14,12,11,1),inset 0 0 0 5px rgba(184,115,51,.45);display:grid;grid-template-columns:84px 1fr;gap:16px;align-items:center;transform-style:preserve-3d;transition:transform .4s var(--ease)}
+.cartao img{width:84px;height:84px;border-radius:50%}
+.cartao .n{font:400 30px/1 var(--titulo);letter-spacing:.12em;color:var(--creme)}
+.cartao .t{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--cobre-claro);margin-top:4px}
+.cartao address{grid-column:1/-1;font-style:normal;font-size:13px;line-height:1.55;color:var(--creme-2);border-top:1px solid rgba(184,115,51,.35);padding-top:12px}
+.cartao address a{display:inline-flex;align-items:center;min-height:44px;margin:-12px 0;color:var(--creme);text-decoration:none}
+.cartao address a:hover{color:var(--cobre-claro)}
+.cartao-legenda{margin:14px 4px 0;font-size:13px;color:var(--creme-2)}
+
+.agenda{background:#F3EBDF;color:#241A14;border-radius:6px 12px 12px 6px;padding:26px 28px 28px;box-shadow:0 30px 60px rgba(0,0,0,.55),-6px 0 0 #2a211c,-8px 0 0 var(--cobre-escuro);background-image:repeating-linear-gradient(180deg,transparent 0 31px,rgba(122,69,32,.12) 31px 32px)}
+.agenda h2{font-size:42px;color:#241A14}
+.agenda .sub{margin:4px 0 16px;font-size:14px;color:#5A4636}
+.campo{margin-top:14px}
+.campo>label,.campo legend{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#7A4520;margin-bottom:6px;padding:0}
+fieldset.campo{border:0;margin:14px 0 0;padding:0}
+.agenda select,.agenda input[type=text]{width:100%;min-height:46px;padding:0 12px;border:1px solid #BFA990;border-radius:8px;background:#FBF6EF;color:#241A14;font:500 16px var(--texto)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;inset:0;cursor:pointer;margin:0}
+.chips span{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid #BFA990;border-radius:999px;font-size:14px;font-weight:600;color:#3a2a1f;background:#FBF6EF;transition:background .15s,color .15s,border-color .15s}
+.chips input:checked+span{background:#241A14;color:#F3EBDF;border-color:#241A14}
+.chips input:focus-visible+span{outline:2px solid #7A4520;outline-offset:2px}
+.erro{margin:6px 0 0;font-size:13px;font-weight:600;color:#8E2A14}
+.erro:empty{display:none}
+.agenda .btn{width:100%;margin-top:20px;background:#241A14;color:#F3EBDF}
+.agenda .btn:hover{background:var(--cobre-escuro)}
+.agenda .obs{margin:10px 0 0;font-size:12px;color:#5A4636;text-align:center}
+.no-js .agenda form{display:none}
+.agenda .sem-js{display:none}
+.no-js .agenda .sem-js{display:block}
+
+/* ---------- rodapé ---------- */
+.rodape{position:relative;z-index:1;background:var(--preto);border-top:1px solid rgba(184,115,51,.35);padding:56px clamp(16px,4vw,56px) 24px}
+.rodape-grade{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px;max-width:1120px;margin:0 auto}
+.rodape h2{font-size:30px;letter-spacing:.12em}
+.rodape h3{font:700 12px var(--texto);letter-spacing:.18em;text-transform:uppercase;color:var(--cobre-claro);margin-bottom:10px}
+.rodape p,.rodape address{margin:0;font-style:normal;font-size:14px;color:var(--creme-2)}
+.rodape a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:var(--creme-2)}
+.rodape a:hover{color:var(--creme)}
+.rodape-fim{max-width:1120px;margin:32px auto 0;padding-top:16px;border-top:1px solid rgba(239,230,220,.1);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:12px;color:#A89C90}
+.rodape-fim a{font-size:12px;color:#A89C90}
+
+/* botão flutuante */
+.whats{position:fixed;right:18px;bottom:18px;z-index:40;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--cobre-claro);color:var(--preto);box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .2s,background .2s}
+.whats:hover{transform:scale(1.06);background:var(--creme)}
+.whats svg{width:28px;height:28px}
+
+/* ---------- celular ---------- */
+@media (max-width:899px){
+  .menu{display:none;position:fixed;inset:68px 12px auto;flex-direction:column;align-items:stretch;padding:10px;background:rgba(14,12,11,.97);border:1px solid rgba(184,115,51,.4);border-radius:14px}
+  .menu.aberto{display:flex}
+  .menu a{padding:0 16px}
+  .menu a.cta{margin:6px 0 0;justify-content:center}
+  .abrir-menu{display:inline-flex;align-items:center}
+  .palco::after{background:linear-gradient(180deg,rgba(14,12,11,.6) 0%,rgba(14,12,11,0) 16%,rgba(14,12,11,0) 45%,rgba(14,12,11,.75) 78%,rgba(14,12,11,.9) 100%)}
+  .passo,.passo.dir{justify-content:center;align-items:flex-end;padding-bottom:32px}
+  .painel{max-width:520px;width:100%;background:rgba(14,12,11,.78)}
+  .js .entra,.js .dir .entra{--de:0px;transform:translateY(32px)}
+  .fixo{flex-direction:column;justify-content:flex-end;align-items:stretch;gap:10px;padding-bottom:20px}
+  .fixo .painel{padding:18px 18px 20px}
+  .fixo .painel p{display:none}
+  .fixo .painel p.mais-cortes{display:block;font-size:13px;margin-top:10px}
+  .fixo h2{font-size:30px}
+  .corte-info{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .corte-info .botoes{margin:0}
+  .corte-info .btn{min-height:44px;padding:0 16px;font-size:14px}
+  .cortes-lista{grid-template-columns:repeat(3,1fr);margin-top:12px}
+  .corte-btn{grid-template-columns:1fr;padding:10px;min-height:72px;text-align:center}
+  .corte-btn .nome{font-size:19px}
+  .corte-btn .tempo{display:none}
+  .corte-info{max-width:none}
+  .corte-info .cena{display:none}
+  .balcao{grid-template-columns:minmax(0,440px);padding-top:96px;padding-bottom:96px}
+  .rodape-grade{grid-template-columns:1fr}
+}
+@media (max-width:420px){ .agenda{padding:22px 18px 24px} .cartao{padding:18px;grid-template-columns:64px 1fr} .cartao img{width:64px;height:64px} }
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .entra{opacity:1;transform:none;transition:none}
+  .dica-rolar i{animation:none}
+  .cartao{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<div class="progresso" aria-hidden="true"></div>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="Cobre Barbearia, voltar ao início">
+    <img src="imagens/logo/logo-cobre.svg" alt="" width="40" height="40">
+    <span>COBRE</span>
+  </a>
+  <button class="abrir-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Principal">
+    <a href="#cortes">Cortes</a>
+    <a href="#barba">Barba</a>
+    <a href="#servicos">Serviços e preços</a>
+    <a class="cta" href="#agendar">Agendar</a>
+  </nav>
+</header>
+
+<div class="palco" aria-hidden="true"><canvas id="tela"></canvas></div>
+<p class="carregando" aria-hidden="true">Preparando a barbearia</p>
+
+<main id="conteudo">
+  <!-- Cena 1: a entrada (T1) -->
+  <section class="cap" id="inicio" data-cena="t1" data-q="0:0,64:1" data-fixo="0" style="--h:200vh" aria-labelledby="t-inicio">
+    <div class="passo">
+      <div class="painel hero entra">
+        <p class="cena">Cena 01 · A entrada</p>
+        <h1 id="t-inicio">Corte e barba com hora marcada no Setor Bueno</h1>
+        <p>Barbearia em Goiânia para quem não quer passar a tarde na fila. Você escolhe o corte, o barbeiro e o horário pelo WhatsApp, chega e senta na cadeira.</p>
+        <div class="botoes">
+          <a class="btn btn-cobre" data-wa="Olá! Quero agendar um horário na Cobre." href="https://wa.me/5562900000000?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20Cobre."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Agendar pelo WhatsApp</a>
+          <a class="btn btn-linha" href="#cortes">Ver os cortes</a>
+        </div>
+        <p class="dica-rolar" aria-hidden="true"><i></i>Role para entrar</p>
+      </div>
+    </div>
+    <div class="passo dir">
+      <div class="painel entra">
+        <p class="cena">A casa</p>
+        <h2>Três cadeiras, nenhuma fila</h2>
+        <ul class="ficha">
+          <li>Onde <b data-d="bairro">Setor Bueno, Goiânia</b></li>
+          <li>Ter a sex <b>9h às 20h</b></li>
+          <li>Sábado <b>8h às 18h</b></li>
+          <li>Estacionamento <b>na rua, sem zona azul</b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cena 2: a aproximação (T2) -->
+  <section class="cap" data-cena="t1" data-q="64:0,92:0.42,122:0.58,150:1" data-fixo="150" style="--h:200vh" aria-labelledby="t-hora">
+    <div class="passo">
+      <div class="painel entra">
+        <p class="cena">Cena 02 · A cadeira</p>
+        <h2 id="t-hora">Hora marcada é hora marcada</h2>
+        <ol class="ordem">
+          <li><b>Você manda o WhatsApp</b>com o corte, o dia e o período.</li>
+          <li><b>A gente confirma o horário</b>em poucos minutos, no horário de funcionamento.</li>
+          <li><b>Chegou, sentou</b>sem senha, sem lista na parede.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="passo dir">
+      <div class="painel entra">
+        <p class="selo"><b>Atrasamos mais de 10 minutos?</b> O acabamento da barba sai por conta da casa.</p>
+        <p>Toalha quente, navalha com lâmina nova para cada cliente e café passado na hora enquanto você espera.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cena 3: o espelho com 3 cortes -->
+  <section class="cap" id="cortes" data-cena="cortes" style="--h:220vh" aria-labelledby="t-cortes">
+    <div class="fixo">
+      <div class="painel entra">
+        <p class="cena">Cena 03 · O espelho</p>
+        <h2 id="t-cortes">Escolha o corte no espelho</h2>
+        <p>Toque num corte e veja como ele fica no mesmo rosto. Depois é só mandar o nome para o barbeiro.</p>
+        <ul class="cortes-lista" role="list">
+          <li><button class="corte-btn" type="button" data-corte="0" aria-pressed="true"><span class="nome">Degradê baixo</span><span class="preco">R$ 55</span><span class="tempo">40 min · máquina e tesoura</span></button></li>
+          <li><button class="corte-btn" type="button" data-corte="1" aria-pressed="false"><span class="nome">Social clássico</span><span class="preco">R$ 50</span><span class="tempo">35 min · risca lateral na tesoura</span></button></li>
+          <li><button class="corte-btn" type="button" data-corte="2" aria-pressed="false"><span class="nome">Topete moderno</span><span class="preco">R$ 60</span><span class="tempo">45 min · volume em cima, laterais baixas</span></button></li>
+        </ul>
+        <p class="mais-cortes">Esses são só alguns dos nossos cortes. Leve uma foto do que você quer e o barbeiro faz igual.</p>
+      </div>
+      <div class="painel corte-info entra" aria-live="polite">
+        <p class="cena">No espelho agora</p>
+        <h3 id="corte-nome">Degradê baixo</h3>
+        <p id="corte-desc">Laterais que somem aos poucos a partir da nuca e textura em cima. Dura umas três semanas bem alinhado.</p>
+        <div class="botoes"><a class="btn btn-cobre" id="corte-wa" data-wa="Olá! Quero agendar o corte Degradê baixo." href="https://wa.me/5562900000000?text=Ol%C3%A1!%20Quero%20agendar%20o%20corte%20Degrad%C3%AA%20baixo.">Quero este corte</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cena 4: a barba (T3) -->
+  <section class="cap" id="barba" data-cena="t3" data-q="0:0,95:1" data-fixo="40" data-funde="corte:0.05" style="--h:220vh" aria-labelledby="t-barba">
+    <div class="passo">
+      <div class="painel entra">
+        <p class="cena">Cena 04 · A barba</p>
+        <h2 id="t-barba">Vira de um lado, vira do outro: a barba ficou no ponto</h2>
+        <p>Linha marcada na navalha e volume do jeito que você pediu. Antes de levantar da cadeira, você confere no espelho com calma.</p>
+      </div>
+    </div>
+    <div class="passo dir">
+      <div class="painel entra">
+        <p class="cena">O ritual, 30 min</p>
+        <ol class="ordem">
+          <li><b>Toalha quente</b>abre os poros e amolece o fio.</li>
+          <li><b>Desenho na navalha</b>bochecha e pescoço com lâmina nova.</li>
+          <li><b>Óleo e balm</b>para a barba não ficar áspera no dia seguinte.</li>
+        </ol>
+        <div class="botoes"><a class="btn btn-cobre" data-wa="Olá! Quero agendar a barba com toalha quente." href="https://wa.me/5562900000000?text=Ol%C3%A1!%20Quero%20agendar%20a%20barba%20com%20toalha%20quente.">Agendar a barba</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cena 5: a virada para o balcão (T4) -->
+  <section class="cap" id="servicos" data-cena="t5" data-q="0:0.25,40:1" data-fixo="0" data-funde="t3:95:0.25" style="--h:220vh" aria-labelledby="t-servicos">
+    <div class="passo dir">
+      <div class="painel entra">
+        <p class="cena">Cena 05 · O balcão</p>
+        <h2 id="t-servicos">Serviços e preços</h2>
+        <ul class="cardapio">
+          <li><span class="s">Corte</span><span class="pontos"></span><span class="v">R$ 50 a 60</span><small>35 a 45 min</small></li>
+          <li><span class="s">Barba com toalha quente</span><span class="pontos"></span><span class="v">R$ 45</span><small>30 min</small></li>
+          <li><span class="s">Corte e barba</span><span class="pontos"></span><span class="v">R$ 90</span><small>70 min</small></li>
+          <li><span class="s">Pezinho e acabamento</span><span class="pontos"></span><span class="v">R$ 20</span><small>15 min, entre um corte e outro</small></li>
+          <li><span class="s">Sobrancelha na navalha</span><span class="pontos"></span><span class="v">R$ 15</span><small>10 min</small></li>
+          <li><span class="s">Pigmentação de barba</span><span class="pontos"></span><span class="v">R$ 40</span><small>20 min, para falhas e fios brancos</small></li>
+        </ul>
+        <p>Pix, cartão ou dinheiro. Criança até 10 anos paga R$ 40 no corte.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cena 6: o tampo do balcão (T5) -->
+  <section class="cap" data-cena="t5" data-q="40:0,95:1" data-fixo="95" style="--h:180vh" aria-label="Chegando ao balcão">
+    <div class="passo">
+      <div class="painel entra">
+        <p class="cena">Cena 06 · A agenda</p>
+        <h2>Seu horário fica anotado aqui</h2>
+        <p>Escolha o serviço, o barbeiro e o período. A mensagem chega pronta no nosso WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="balcao" id="agendar" data-cena="fim" aria-labelledby="t-agendar">
+    <div class="cartao-wrap entra">
+      <div class="cartao" id="cartao">
+        <img src="imagens/logo/logo-cobre.svg" alt="Logo da Cobre Barbearia" width="84" height="84">
+        <div><p class="n" style="margin:0">COBRE</p><p class="t" style="margin:0">Barbearia · Goiânia</p></div>
+        <address>
+          <span data-d="endereco">Rua Exemplo, 123, Setor Bueno, Goiânia</span><br>
+          Ter a sex, 9h às 20h · Sáb, 8h às 18h<br>
+          <a data-wa="Olá! Vim pelo site da Cobre." href="https://wa.me/5562900000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Cobre." data-d="whatsTexto">(62) 90000-0000</a> ·
+          <a data-d-ig href="https://instagram.com/suabarbearia" target="_blank" rel="noopener noreferrer">@suabarbearia</a>
+        </address>
+      </div>
+      <p class="cartao-legenda">Leve o cartão: no balcão tem sempre um.</p>
+    </div>
+
+    <div class="agenda entra">
+      <h2 id="t-agendar">Agenda</h2>
+      <p class="sub">Cobre Barbearia · a confirmação vem pelo WhatsApp</p>
+      <form id="form-agenda" novalidate>
+        <div class="campo">
+          <label for="f-servico">Serviço</label>
+          <select id="f-servico" name="servico">
+            <option>Corte</option>
+            <option>Barba com toalha quente</option>
+            <option>Corte e barba</option>
+            <option>Pezinho e acabamento</option>
+            <option>Sobrancelha na navalha</option>
+            <option>Pigmentação de barba</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="f-barbeiro">Barbeiro</label>
+          <select id="f-barbeiro" name="barbeiro">
+            <option>Tanto faz, o primeiro livre</option>
+            <option>Davi</option>
+            <option>Rafa</option>
+            <option>Téo</option>
+          </select>
+        </div>
+        <fieldset class="campo">
+          <legend>Dia</legend>
+          <div class="chips" id="f-dias"></div>
+        </fieldset>
+        <fieldset class="campo">
+          <legend>Período</legend>
+          <div class="chips">
+            <label><input type="radio" name="periodo" value="manhã" checked><span>Manhã</span></label>
+            <label><input type="radio" name="periodo" value="tarde"><span>Tarde</span></label>
+            <label><input type="radio" name="periodo" value="noite (até 20h)"><span>Noite</span></label>
+          </div>
+        </fieldset>
+        <div class="campo">
+          <label for="f-nome">Seu nome</label>
+          <input type="text" id="f-nome" name="nome" autocomplete="given-name" aria-describedby="e-nome" maxlength="60">
+          <p class="erro" id="e-nome" role="alert"></p>
+        </div>
+        <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+        <p class="obs">Abre o WhatsApp com a mensagem pronta. Nada é enviado sem você tocar em enviar lá.</p>
+      </form>
+      <p class="sem-js"><a class="btn" href="https://wa.me/5562900000000?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20Cobre.">Agendar pelo WhatsApp</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="rodape-grade">
+    <div>
+      <h2>COBRE</h2>
+      <p>Barbearia com hora marcada no Setor Bueno, Goiânia.</p>
+    </div>
+    <div>
+      <h3>Endereço e horário</h3>
+      <address><span data-d="endereco">Rua Exemplo, 123, Setor Bueno, Goiânia</span><br>Ter a sex, 9h às 20h<br>Sábado, 8h às 18h</address>
+    </div>
+    <div>
+      <h3>Contato</h3>
+      <a data-wa="Olá! Vim pelo site da Cobre." href="https://wa.me/5562900000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Cobre." data-d="whatsTexto">(62) 90000-0000</a><br>
+      <a data-d-ig href="https://instagram.com/suabarbearia" target="_blank" rel="noopener noreferrer">@suabarbearia</a>
+    </div>
+  </div>
+  <div class="rodape-fim">
+    <span>Barbearia fictícia, modelo de demonstração. Cenas e fotos geradas por IA.</span>
+    <a href="https://bonidigital.com.br" target="_blank" rel="noopener noreferrer">Site por Boni Digital Studio</a>
+  </div>
+</footer>
+
+<a class="whats" data-wa="Olá! Quero agendar um horário na Cobre." href="https://wa.me/5562900000000?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20Cobre." aria-label="Agendar pelo WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+<script>
+/* ===== Dados da barbearia: trocar aqui para um cliente novo ===== */
+var DADOS = {
+  nome: 'Cobre Barbearia',
+  whatsapp: '5562900000000',
+  whatsTexto: '(62) 90000-0000',
+  instagram: 'suabarbearia',
+  bairro: 'Setor Bueno, Goiânia',
+  endereco: 'Rua Exemplo, 123, Setor Bueno, Goiânia',
+  diasAbertos: [2, 3, 4, 5, 6], // 0 = domingo
+  cortes: [
+    { nome: 'Degradê baixo', preco: 'R$ 55', desc: 'Laterais que somem aos poucos a partir da nuca e textura em cima. Dura umas três semanas bem alinhado.', img: 'imagens/cortes/corte-a-degrade' },
+    { nome: 'Social clássico', preco: 'R$ 50', desc: 'Risca lateral feita na tesoura e laterais curtas. Penteia em dois minutos de manhã e serve para reunião e casamento.', img: 'imagens/cortes/corte-b-social' },
+    { nome: 'Topete moderno', preco: 'R$ 60', desc: 'Volume em cima e laterais baixas. A gente ensina a modelar com pomada para ficar igual em casa.', img: 'imagens/cortes/corte-c-topete' }
+  ]
+};
+
+(function () {
+  'use strict';
+  var doc = document.documentElement;
+  doc.classList.remove('no-js'); doc.classList.add('js');
+
+  function wa(texto) { return 'https://wa.me/' + DADOS.whatsapp + '?text=' + encodeURIComponent(texto); }
+
+  /* dados na página */
+  document.querySelectorAll('[data-d]').forEach(function (el) { var v = DADOS[el.getAttribute('data-d')]; if (v) el.textContent = v; });
+  document.querySelectorAll('[data-d-ig]').forEach(function (el) { el.href = 'https://instagram.com/' + DADOS.instagram; el.textContent = '@' + DADOS.instagram; });
+  document.querySelectorAll('[data-wa]').forEach(function (el) { el.href = wa(el.getAttribute('data-wa')); });
+
+  /* menu do celular */
+  var botaoMenu = document.querySelector('.abrir-menu'), menu = document.getElementById('menu');
+  botaoMenu.addEventListener('click', function () {
+    var aberto = menu.classList.toggle('aberto');
+    botaoMenu.setAttribute('aria-expanded', aberto);
+    botaoMenu.textContent = aberto ? 'Fechar' : 'Menu';
+  });
+  menu.addEventListener('click', function (e) { if (e.target.closest('a')) { menu.classList.remove('aberto'); botaoMenu.setAttribute('aria-expanded', 'false'); botaoMenu.textContent = 'Menu'; } });
+
+  /* entrada dos painéis pelos lados */
+  var obs = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visivel'); obs.unobserve(e.target); } }); }, { threshold: 0.2 });
+  document.querySelectorAll('.entra').forEach(function (el) { obs.observe(el); });
+
+  /* ===== palco: a câmera anda com a rolagem ===== */
+  var reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var conexao = navigator.connection || {};
+  var leve = reduz || conexao.saveData || /(^|-)2g$/.test(conexao.effectiveType || '');
+  var modo = innerWidth < 700 ? 'm' : 'd';
+  // quadros de cada cena (24 por segundo). Cada <section data-cena> diz em data-q que trecho usa:
+  // "quadro:avanço" (avanço de 0 a 1 dentro da faixa), com interpolação entre os pontos.
+  // a barba tem um vídeo por corte: t3a (degradê), t3b (social), t3c (topete); a faixa diz só "t3"
+  var TAKES = { t1: 192, t3a: 96, t3b: 96, t3c: 96, t5: 96 };
+  function real(t) { return t === 't3' ? 't3' + 'abc'.charAt(corteAtual) : t; }
+  // o fim do t1 é o espelho com o corte A (o mesmo rosto dos cortes e da barba)
+  var FIM_T1 = 150;
+  var tela = document.getElementById('tela'), ctx = tela.getContext('2d'); ctx.imageSmoothingQuality = 'high';
+  var quadros = {}, cortes = [], aviso = document.querySelector('.carregando');
+  var corteAtual = 0, cortePrev = 0, corteTroca = 1, pedido = false;
+
+  function caminho(t, i) { return 'imagens/quadros/' + t + '/' + modo + '/' + String(i + 1).padStart(3, '0') + '.webp'; }
+  // fila de download: no máximo 4 quadros por vez, para não travar o celular decodificando centenas de imagens juntas
+  var filaRede = [], ativos = 0, liberado = false;
+  function bombear() { while (liberado && ativos < 4 && filaRede.length) { var im = filaRede.shift(); ativos++; im.src = im.alvo; } }
+  function carregar(src, cb, urgente) {
+    var im = new Image(); im.decoding = 'async'; im.alvo = src;
+    im.onload = function () { im.ok = true; ativos--; cb && cb(); pedir(); bombear(); };
+    im.onerror = function () { ativos--; cb && cb(); bombear(); };
+    if (urgente) { im.src = src; ativos++; } else { filaRede.push(im); bombear(); }
+    return im;
+  }
+  // o resto dos quadros só começa depois que a página abriu
+  function liberar() { if (liberado) return; liberado = true; bombear(); }
+  addEventListener('load', function () { (window.requestIdleCallback || setTimeout)(liberar, { timeout: 1500 }); });
+  addEventListener('scroll', liberar, { once: true, passive: true });
+
+  DADOS.cortes.forEach(function (c, i) { cortes[i] = carregar(c.img + '-' + modo + '.webp'); });
+
+  // modo leve: só o quadro data-fixo de cada faixa
+  var FIXOS = {};
+  [].forEach.call(document.querySelectorAll('[data-fixo]'), function (el) {
+    var t = el.getAttribute('data-cena');
+    (t === 't3' ? ['t3a', 't3b', 't3c'] : [t]).forEach(function (k) { (FIXOS[k] = FIXOS[k] || []).push(+el.getAttribute('data-fixo')); });
+  });
+  FIXOS.t1.push(FIM_T1); FIXOS.t5.push(95); ['t3a', 't3b', 't3c'].forEach(function (k) { FIXOS[k].push(95); });
+  function prepararTake(t, cb) {
+    if (quadros[t]) return cb && cb();
+    var n = TAKES[t]; quadros[t] = new Array(n);
+    if (leve) { var f = FIXOS[t] || [0], falta = f.length; f.forEach(function (i) { quadros[t][i] = carregar(caminho(t, i), function () { if (--falta === 0 && cb) cb(); }); }); return; }
+    var faltam = n;
+    // primeiro e último antes; depois de 16 em 16, de 8 em 8... até todos (a rolagem funciona cedo e vai ficando mais fina)
+    var ordem = [0, n - 1];
+    [16, 8, 4, 2, 1].forEach(function (passo) { for (var i = 0; i < n; i += passo) if (ordem.indexOf(i) < 0) ordem.push(i); });
+    ordem.forEach(function (i, k) { quadros[t][i] = carregar(caminho(t, i), function () { if (--faltam === 0 && cb) cb(); }, t === 't1' && k === 0); });
+  }
+  prepararTake('t1', function () {
+    aviso.classList.add('ok');
+    // em sequência para não disputar banda com a cena atual
+    // a barba dos outros cortes só carrega quando a pessoa escolhe o corte
+    var fila = ['t3a', 't5'];
+    (function proxima() { var t = fila.shift(); if (t) prepararTake(t, proxima); })();
+  });
+  setTimeout(function () { aviso.classList.add('ok'); }, 6000);
+
+  function quadro(t, i) {
+    var lista = quadros[t]; if (!lista) return null;
+    if (lista[i] && lista[i].ok) return lista[i];
+    for (var d = 1; d < lista.length; d++) {
+      if (lista[i - d] && lista[i - d].ok) return lista[i - d];
+      if (lista[i + d] && lista[i + d].ok) return lista[i + d];
+    }
+    return null;
+  }
+
+  // logo gravado na placa de cobre (posições medidas nos quadros 1280x720)
+  var gravado = new Image();
+  gravado.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><g fill="none" stroke="#3a200e"><circle cx="200" cy="170" r="118" stroke-width="5"/><circle cx="200" cy="170" r="106" stroke-width="2"/><path d="M262 112 A82 82 0 1 0 262 228" stroke-width="16"/></g><g fill="#3a200e" transform="rotate(-9 200 172)"><path d="M192 160 L300 160 Q314 160 316 172 L318 184 Q306 192 284 192 L210 190 Q196 189 192 180 Z"/><rect x="112" y="166" width="80" height="10" rx="5"/></g><g fill="#3a200e" text-anchor="middle" font-family="Bebas Neue,Oswald,Arial Narrow,sans-serif"><text x="200" y="336" font-size="60" letter-spacing="14">COBRE</text></g></svg>');
+  gravado.onload = function () { gravado.ok = true; pedir(); };
+  var PLACA = { // índice do quadro: [cx, cy, raio]
+    t5: [[0, 640, 207, 118], [16, 643, 187, 126], [32, 661, 118, 148], [48, 763, -59, 171], [56, 800, -200, 180]]
+  };
+  function placa(t, f) {
+    var k = PLACA[t]; if (!k || f < k[0][0]) return null;
+    for (var j = 1; j < k.length; j++) if (f <= k[j][0]) {
+      var a = k[j - 1], b = k[j], u = (f - a[0]) / (b[0] - a[0]);
+      return [a[1] + (b[1] - a[1]) * u, a[2] + (b[2] - a[2]) * u, a[3] + (b[3] - a[3]) * u];
+    }
+    return null;
+  }
+
+  var caps = [].slice.call(document.querySelectorAll('[data-cena]'));
+  var barra = document.querySelector('.progresso'), topo = document.querySelector('.topo');
+  var W = 0, H = 0;
+  function medir() {
+    var dpr = Math.min(devicePixelRatio || 1, 1.5);
+    W = tela.width = Math.round(innerWidth * dpr); H = tela.height = Math.round(innerHeight * dpr); ctx.imageSmoothingQuality = 'high'; pedir();
+  }
+  addEventListener('resize', medir); medir();
+
+  var geo = null; // transformação do quadro atual (cover)
+  function desenhar(im, alpha) {
+    if (!im) return;
+    var s = Math.max(W / im.naturalWidth, H / im.naturalHeight), w = im.naturalWidth * s, h = im.naturalHeight * s;
+    geo = { s: s, x: (W - w) / 2, y: (H - h) / 2, ox: im.naturalWidth < 1000 ? 440 * (im.naturalHeight / 720) : 0, k: im.naturalHeight / 720 };
+    ctx.globalAlpha = alpha == null ? 1 : alpha; ctx.drawImage(im, geo.x, geo.y, w, h); ctx.globalAlpha = 1;
+  }
+  function desenharPlaca(p, alpha) {
+    if (!p || !gravado.ok || !geo) return;
+    var k = geo.k, cx = geo.x + (p[0] * k - geo.ox) * geo.s, cy = geo.y + p[1] * k * geo.s, r = p[2] * k * geo.s;
+    var lado = r * 1.62;
+    ctx.save(); ctx.globalAlpha = 0.62 * (alpha == null ? 1 : alpha); ctx.globalCompositeOperation = 'multiply';
+    ctx.beginPath(); ctx.arc(cx, cy, r * 0.97, 0, Math.PI * 2); ctx.clip();
+    ctx.drawImage(gravado, cx - lado / 2, cy - lado * 0.47, lado, lado);
+    ctx.restore();
+  }
+
+  // posições dos capítulos na página (medidas uma vez e a cada redimensionamento)
+  var faixas = [];
+  function medirFaixas() {
+    faixas = caps.map(function (el) {
+      var r = el.getBoundingClientRect(), q = (el.getAttribute('data-q') || '').split(',').filter(Boolean).map(function (x) { return x.split(':').map(Number); });
+      var fu = (el.getAttribute('data-funde') || '').split(':');
+      return { el: el, cena: el.getAttribute('data-cena'), top: r.top + scrollY, h: r.height, q: q, fixo: +el.getAttribute('data-fixo'),
+        funde: fu[0] ? { de: fu[0], quadro: fu.length > 2 ? +fu[1] : 0, ate: +fu[fu.length - 1] } : null };
+    });
+  }
+  addEventListener('resize', medirFaixas); addEventListener('load', medirFaixas); medirFaixas();
+
+  // rolagem amortecida: a câmera segue a rolagem com um leve atraso, sem saltos
+  var y = scrollY, ultimoT = 0;
+  function faixaEm(pos) {
+    for (var i = faixas.length - 1; i >= 0; i--) if (faixas[i].top <= pos + 1) return faixas[i];
+    return faixas[0];
+  }
+  function avanco(fx, pos) {
+    // a cena anda durante a faixa inteira; só os cortes (que ficam presos na tela) param no fim
+    var total = fx.cena === 'cortes' ? fx.h - innerHeight : fx.h;
+    return total <= 0 ? (pos >= fx.top ? 1 : 0) : Math.min(1, Math.max(0, (pos - fx.top) / total));
+  }
+  // desenha a posição f (fracionária) misturando os dois quadros vizinhos
+  function desenharCena(t, f, alpha) {
+    if (y === scrollY) f = Math.round(f); // parado: um quadro só, sem mistura (fica nítido)
+    var i0 = Math.floor(f), i1 = Math.min(TAKES[t] - 1, i0 + 1), a = f - i0, al = alpha == null ? 1 : alpha;
+    var q0 = quadro(t, i0), q1 = quadro(t, i1);
+    if (!q0) { if (t.charAt(1) === '3' && cortes[corteAtual].ok) desenhar(cortes[corteAtual], al); return; } // barba ainda carregando: fica o corte
+    desenhar(q0, al);
+    if (a > 0.02 && q1 && q1 !== q0 && quadros[t][i1] && quadros[t][i1].ok) desenhar(q1, a * al);
+  }
+  function mapear(q, p) {
+    if (p <= q[0][1]) return q[0][0];
+    for (var j = 1; j < q.length; j++) if (p <= q[j][1]) {
+      var a = q[j - 1], b = q[j]; return a[0] + (b[0] - a[0]) * (p - a[1]) / (b[1] - a[1]);
+    }
+    return q[q.length - 1][0];
+  }
+
+  function frame(agora) {
+    pedido = false;
+    var dt = ultimoT ? Math.min(64, agora - ultimoT) : 16; ultimoT = agora;
+    var alvo = scrollY;
+    y = reduz ? alvo : y + (alvo - y) * (1 - Math.exp(-dt / 120));
+    if (Math.abs(alvo - y) < 0.4) y = alvo;
+    var max = doc.scrollHeight - innerHeight;
+    barra.style.transform = 'scaleX(' + (max > 0 ? alvo / max : 0) + ')';
+    topo.classList.toggle('solido', alvo > 40);
+
+    var fx = faixaEm(y), cena = real(fx.cena), p = avanco(fx, y);
+    ctx.fillStyle = '#0E0C0B'; ctx.fillRect(0, 0, W, H);
+
+    if (cena === 'cortes') {
+      desenhar(quadro('t1', FIM_T1));
+      var entrada = Math.min(1, p / 0.12);
+      if (corteTroca < 1 && cortes[cortePrev].ok) desenhar(cortes[cortePrev], entrada);
+      if (cortes[corteAtual].ok) desenhar(cortes[corteAtual], entrada * (corteTroca < 1 ? corteTroca : 1));
+    } else if (cena === 'fim') {
+      desenhar(quadro('t5', TAKES.t5 - 1));
+      desenharPlaca(placa('t5', TAKES.t5 - 1), 1);
+    } else {
+      var f = leve ? fx.fixo : mapear(fx.q, p), mistura = 1;
+      // fusão de entrada: a cena anterior se dissolve nesta no começo da faixa
+      if (fx.funde && p < fx.funde.ate && !leve) {
+        mistura = p / fx.funde.ate;
+        if (fx.funde.de === 'corte') desenhar(cortes[corteAtual].ok ? cortes[corteAtual] : quadro('t1', FIM_T1));
+        else desenhar(quadro(real(fx.funde.de), fx.funde.quadro) || cortes[corteAtual]);
+      }
+      if (leve) desenhar(quadro(cena, f) || cortes[corteAtual]); else desenharCena(cena, f, mistura);
+      if (cena === 't5') desenharPlaca(placa('t5', f), mistura);
+    }
+    if (corteTroca < 1) { corteTroca = Math.min(1, corteTroca + (reduz ? 1 : dt / 350)); }
+    if (y !== alvo || corteTroca < 1) pedir();
+  }
+  function pedir() { if (!pedido) { pedido = true; requestAnimationFrame(frame); } }
+  addEventListener('scroll', pedir, { passive: true });
+
+  /* ===== cortes ===== */
+  var botoesCorte = document.querySelectorAll('.corte-btn');
+  var cNome = document.getElementById('corte-nome'), cDesc = document.getElementById('corte-desc'), cWa = document.getElementById('corte-wa');
+  botoesCorte.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var i = +b.getAttribute('data-corte'); if (i === corteAtual) return;
+      cortePrev = corteAtual; corteAtual = i; corteTroca = 0;
+      prepararTake(real('t3')); // já baixa a barba deste corte
+      botoesCorte.forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+      var c = DADOS.cortes[i];
+      cNome.textContent = c.nome; cDesc.textContent = c.desc;
+      cWa.href = wa('Olá! Quero agendar o corte ' + c.nome + ' (' + c.preco + ').');
+      pedir();
+    });
+  });
+
+  /* ===== cartão: inclinação no mouse ===== */
+  var cartao = document.getElementById('cartao');
+  if (!reduz && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    cartao.addEventListener('pointermove', function (e) {
+      var r = cartao.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+      cartao.style.transform = 'rotateY(' + (x * 14) + 'deg) rotateX(' + (-y * 14) + 'deg)';
+    });
+    cartao.addEventListener('pointerleave', function () { cartao.style.transform = ''; });
+  }
+
+  /* ===== agenda ===== */
+  var SEMANA = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
+  var dias = document.getElementById('f-dias'), d = new Date(), feitos = 0;
+  while (feitos < 6) {
+    if (DADOS.diasAbertos.indexOf(d.getDay()) >= 0) {
+      var rotulo = (feitos === 0 && d.toDateString() === new Date().toDateString()) ? 'Hoje' : SEMANA[d.getDay()] + ' ' + d.getDate() + '/' + (d.getMonth() + 1);
+      var l = document.createElement('label');
+      l.innerHTML = '<input type="radio" name="dia"><span></span>';
+      l.querySelector('input').value = rotulo; l.querySelector('span').textContent = rotulo;
+      if (!feitos) l.querySelector('input').checked = true;
+      dias.appendChild(l); feitos++;
+    }
+    d.setDate(d.getDate() + 1);
+  }
+  var form = document.getElementById('form-agenda'), nome = document.getElementById('f-nome'), erro = document.getElementById('e-nome');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var n = nome.value.trim();
+    if (n.length < 2) { erro.textContent = 'Escreva seu nome para o barbeiro saber quem chega.'; nome.setAttribute('aria-invalid', 'true'); nome.focus(); return; }
+    erro.textContent = ''; nome.removeAttribute('aria-invalid');
+    var v = function (s) { var el = form.querySelector(s); return el ? el.value : ''; };
+    var texto = 'Olá! Quero agendar na ' + DADOS.nome + '.\n' +
+      'Nome: ' + n + '\nServiço: ' + v('#f-servico') + '\nBarbeiro: ' + v('#f-barbeiro') +
+      '\nDia: ' + v('input[name=dia]:checked') + '\nPeríodo: ' + v('input[name=periodo]:checked');
+    window.open(wa(texto), '_blank', 'noopener');
+  });
+  nome.addEventListener('input', function () { if (nome.value.trim().length >= 2) { erro.textContent = ''; nome.removeAttribute('aria-invalid'); } });
+
+  pedir();
+})();
+</script>
+</body>
+</html>
